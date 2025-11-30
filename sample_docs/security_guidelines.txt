@@ -1,0 +1,6 @@
+Title: IT Security Guidelines
+
+Employees must update passwords every 45 days.
+Do not share credentials with anyone.
+Sensitive data must be stored only in approved systems.
+Report security incidents within 24 hours.

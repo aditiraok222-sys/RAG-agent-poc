@@ -1,0 +1,13 @@
+Setup guide for the demo project.
+
+1. Ensure Python 3.8+ is installed.
+2. Install dependencies:
+   pip install -r requirements.txt
+
+3. Run ingestion to build the FAISS store:
+   python src/ingest/ingest_docs.py
+
+4. Start the API server:
+   uvicorn src.api.main:app --reload
+
+This guide is intentionally short — it's a demo.

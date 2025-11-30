@@ -1,0 +1,10 @@
+Welcome to the sample docs collection.
+
+This repository demonstrates a simple local RAG (Retrieval-Augmented Generation) pipeline.
+You can ingest these text files into a FAISS vector store and query them via the API.
+
+Key points:
+- Documents are chunked and embedded.
+- FAISS stores vectors for nearest-neighbor search.
+
+Enjoy testing the demo!

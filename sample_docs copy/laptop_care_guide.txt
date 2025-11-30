@@ -1,0 +1,5 @@
+Title: Laptop Care Guide
+
+Avoid installing unauthorized software.
+Report hardware issues immediately to IT Support.
+Perform weekly updates to maintain system performance.

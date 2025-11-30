@@ -1,0 +1,5 @@
+Title: Remote Work Security
+
+Use VPN when accessing company resources remotely.
+Avoid public Wi-Fi for confidential tasks.
+Enable multi-factor authentication on all accounts.

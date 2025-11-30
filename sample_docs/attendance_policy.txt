@@ -1,0 +1,5 @@
+Title: Attendance Policy
+
+Employees must clock in by 10:30 AM.
+Three late marks in a month equal half-day deduction.
+Official leaves and WFH days must be logged in the portal.

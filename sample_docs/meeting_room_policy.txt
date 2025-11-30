@@ -1,0 +1,5 @@
+Title: Meeting Room Policy
+
+Meeting rooms must be booked through the Room Booking App.
+Rooms not used within 10 minutes of booking are auto-released.
+Meals are not allowed inside meeting rooms.

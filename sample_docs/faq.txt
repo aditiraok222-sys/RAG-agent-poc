@@ -1,0 +1,10 @@
+FAQ
+
+Q: What does this demo do?
+A: It shows local RAG architecture using sentence-transformers + FAISS.
+
+Q: Can I extend it?
+A: Yes. Swap the embedder, add a real LLM, or improve chunking.
+
+Q: Where are the indexed documents stored?
+A: In the `store/` folder next to the code (created after ingestion).
